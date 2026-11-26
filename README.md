@@ -14,4 +14,5 @@ The page contains one card with:
 4. Email and hobby
 
 ## Live Page
-The link will be added later.
+https://ba-lij.github.io/kku-111ifs-lab1/
+
